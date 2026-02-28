@@ -1,0 +1,401 @@
+.big {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    width: 100%;
+    padding-bottom: 40px;
+    gap: 12px;
+}
+
+.head {
+display: flex;
+height: 44px;
+width: 100%;
+justify-content: center;
+align-items: center;
+gap: 24px;
+background: rgba(245, 245, 247, 0.80);
+margin: 0;
+padding: bottom;
+}
+body {
+    margin: 0;
+}
+.bar {
+    display: flex;
+    gap: 24px;
+    color: #000;
+text-align: center;
+font-size: 12px;
+
+}
+.menu {
+display: flex;
+gap: 24px;
+}
+.menu-icon {
+    display: none;
+}
+@media (max-width: 768px) {
+    .head {
+        justify-content: space-between;
+    }
+    .bar {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+}
+.sec2 {
+    display: flex;
+padding: 16px 0;
+justify-content: center;
+align-items: center;
+gap: 4px;
+background: #FFF;
+color: #1D1D1F;
+text-align: center;
+font-family: Inter;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 20px; /* 142.857% */
+height: 52px;
+}
+.background1{
+    background-image: url("./background1.jpg");
+    width: 100%;
+    height: 692px;
+    background-position: center;
+    margin: 0%;
+     background-repeat: no-repeat;
+}
+.text1 {
+color: #F5F5F7;
+font-size: 52px;
+
+}
+.frame1 {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+padding: 58px ;
+}
+.text2 {
+    color: #F5F5F7;
+text-align: center;
+font-size: 24px;
+margin: 0;
+}
+.text3 {
+display: flex;
+padding: 12px 20px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 999px;
+background: #0071E3;
+}
+.text4 {
+display: flex;
+padding: 12px 20px;
+justify-content: center;
+align-items: center;
+border-radius: 999px;
+border: 1px solid #2997FF;color: #2997FF;
+}
+.frame2 {
+    display: flex;
+align-items: center;
+gap: 16px;
+}
+.background2 {
+    background-image: url(background2.jpg);
+      width: 100%;
+    height: 692px;
+    background-position: center;
+     background-repeat: no-repeat;
+}
+
+.background3 {
+    background-image: url(background3.jpg);
+    width: 100%;
+    height: 692px;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+    
+
+}
+.gift {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.hello {
+text-align: center;
+font-family: Inter;
+font-size: 20px;
+color:  linear-gradient(90deg, #0090F7 0%, #BA62FC 33.33%, #F2416B 66.67%, #F55600 100%);
+
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.frame13 {
+display: flex;
+gap: 12px;
+
+}
+.con1 {
+background-image: url(jijig1.jpg);
+display: flex;
+justify-content: center;
+align-items: end;
+position: relative;
+
+}
+.con2 {
+    background-image: url(jijig2.jpg);
+}
+.image {
+    width: 942px;
+height: 580px;
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+}
+
+.con3 {
+    background-image: url(jijig3.jpg);
+}
+.con4 {
+    background-image: url(jijig4.png);
+}
+.con5 {
+    background-image: url(jijig5.jpg);
+    position: relative;
+
+}
+.con6 {
+    background-image: url(jijig6.jpg);
+}
+
+.frame3 {
+    display: flex;
+    gap: 12px;
+}
+.frame2 {
+    display: flex;
+    gap: 12px;
+}
+.contain {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.air {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 30px;
+    
+}
+.iconic {
+font-size: 18px;
+color: white;
+width: 100%;
+height: 69px;
+justify-content: center;
+flex-direction: column;
+}
+.c1 {
+    display: flex;
+flex-direction: column;
+align-items: center;
+width: 241px;
+height: 161px;
+position: absolute;
+bottom: 100px;
+justify-content: center;
+
+}
+.watch {
+    color: #000;
+    font-size: 28px;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.text5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.text6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 296px;
+    left: 170px;
+    justify-content: center;
+}
+.scroll-area {
+    display: flex;
+    gap: 24px;
+    overflow: scroll;
+    scroll-snap-type: x mandatory;
+    background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+scroll-behavior: smooth;
+
+}
+
+.pic {
+    min-width: 1250px;
+    height: 668px;
+    scroll-snap-align: center;
+    position: relative;
+
+}
+.movie1 {
+    background-image: url(movie9.jpg);  
+    
+}
+.movie2 {
+    background-image: url(movie2.jpg);
+}
+.movie3 {
+    background-image: url(movie3.jpg);
+}
+.movie4 {
+    background-image: url(movie4.jpg);
+}
+.movie5 {
+    background-image: url(movie5.jpg);
+}
+.movie6 { 
+    background-image: url(movie6.jpg);
+}
+.movie7 {
+    background-image: url(movie7.jpg);
+}
+.movie8 { 
+    background-image: url(movie8.jpg);
+}
+.movie9 {
+    background-image: url(movie1.jpg);
+}
+.circle {
+    width: 8px;
+    height: 8px;
+    border-radius: 100%;
+    background-color: gray;
+
+}
+.circle:hover {
+    background-color: black;
+}
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.c6  {
+    display: flex;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 999px;
+background: #F5F5F7;
+color: black;
+font-size: 17px;
+width: 133px;
+height: 44px;
+top: 556px;
+display: inline-flex;
+padding: 12px 20px;
+}
+.c7 {
+    font-size: 17px;
+    color: white;
+    opacity: 0.999;
+    width: 353px;
+    height: 20px;  
+    }
+.pos1 {
+    position: absolute;
+    bottom: 30px;
+    display: flex;
+    align-items: center;
+    left: 80px;
+    justify-content: space-around;
+    gap: 24px;
+}
+.last {
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+}
+
+.last-scroll {
+    display: flex;
+    gap: 24px;
+    animation: s 40s linear infinite;
+}
+
+.gradient {
+    min-width: 417px;
+    height: 236px
+}
+.scroll1 {
+    background-image: url(gradient1.png);
+}
+.scroll2 {
+     background-color: #1B2632;
+     display: flex;
+     align-items: center;
+     position: relative;
+}
+.scroll3 {
+    background-image: url(gradient3.png);
+}
+.scroll4 {
+    background-image: url(gradient4.png);
+}
+.scroll5 {
+    background-image: url(gradient5.jpg);
+}
+.wknd {
+    width: 196px;
+    height: 196px;
+    background-color: #1B2632;
+    margin-left: 20px;
+    background-image: url(gradient2.jpg);
+}
+
+@keyframes s {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
